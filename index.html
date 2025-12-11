@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rtech Agency — Creative • Secure • Future-Ready</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Rtech<span>Agency</span></a>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <h1 class="headline">We Build Creative, Secure & <span class="accent">Future‑Ready</span> Digital Solutions</h1>
+        <p class="sub">Video Editing · Graphic Design · Cybersecurity · Web & App Development · Marketing</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Get Quote</a>
+          <a href="#services" class="btn btn-ghost">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-panel reveal-tilt" data-tilt>
+        <div class="panel-content">
+          <h3>Featured Service</h3>
+          <p>Cybersecurity & Penetration Testing — Defence-first builds.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid services-grid">
+        <article class="service-card reveal">
+          <h3>Video Editing</h3>
+          <p>Short form & long form — ads, social, and cinematic edits.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Graphic Design</h3>
+          <p>Logos, posters, motion graphics and brand identity.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Cybersecurity</h3>
+          <p>Pentesting, vulnerability assessments, SOC & IR.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Web App Development</h3>
+          <p>Fast, secure, responsive web applications and dashboards.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>SEO & Marketing</h3>
+          <p>Organic growth, paid ads, content & analytics.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Maintenance</h3>
+          <p>Ongoing support, monitoring & updates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="portfolio-grid">
+        <div class="folio-item reveal">
+          <div class="thumb">Project 1</div>
+          <p>Brand identity & launch campaign</p>
+        </div>
+        <div class="folio-item reveal">
+          <div class="thumb">Project 2</div>
+          <p>eCommerce platform & analytics</p>
+        </div>
+        <div class="folio-item reveal">
+          <div class="thumb">Project 3</div>
+          <p>Penetration test & remediation</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2 class="section-title">About Us</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Rtech is a cross-disciplinary agency that blends design, development and security to ship products businesses can trust.</p>
+          <ul>
+            <li>Expert team</li>
+            <li>Fast delivery</li>
+            <li>Modern & secure</li>
+          </ul>
+        </div>
+        <div class="about-timeline reveal">
+          <div class="timeline-item"><strong>2020</strong> — Agency founded</div>
+          <div class="timeline-item"><strong>2022</strong> — 100+ projects</div>
+          <div class="timeline-item"><strong>2025</strong> — Expanded to security services</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form reveal">
+        <div class="row">
+          <input name="name" placeholder="Your name" required>
+          <input name="email" placeholder="Email" type="email" required>
+        </div>
+        <select name="service">
+          <option value="">Select service</option>
+          <option>Cybersecurity</option>
+          <option>Design</option>
+          <option>Web Development</option>
+          <option>Marketing</option>
+        </select>
+        <textarea name="message" placeholder="Tell us about your project" rows="4"></textarea>
+        <div class="form-ctas">
+          <button type="submit" class="btn btn-primary">Send Request</button>
+          <a href="https://wa.me/92" class="btn btn-ghost" target="_blank">WhatsApp</a>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Rtech Agency — Made with ❤</div>
+      <nav class="footer-nav"><a href="#privacy">Privacy</a><a href="#terms">Terms</a></nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
